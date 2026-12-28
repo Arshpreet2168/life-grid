@@ -1,0 +1,14 @@
+{
+  "source": "General movement examples for an editable starter plan",
+  "movements": [
+    {"id":"chair-squat","name":"Chair squat","type":"strength"},
+    {"id":"wall-pushup","name":"Wall push-up","type":"strength"},
+    {"id":"band-row","name":"Light band row","type":"strength"},
+    {"id":"glute-bridge","name":"Glute bridge","type":"strength"},
+    {"id":"bird-dog","name":"Bird dog","type":"strength"},
+    {"id":"dead-bug","name":"Dead bug","type":"strength"},
+    {"id":"walk","name":"Comfortable walk","type":"cardio"},
+    {"id":"cycle","name":"Easy cycling","type":"cardio"},
+    {"id":"rest","name":"Rest and recovery","type":"rest"}
+  ]
+}
