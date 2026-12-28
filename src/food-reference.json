@@ -1,0 +1,232 @@
+{
+  "source": "USDA FoodData Central, SR Legacy (April 2018), public domain",
+  "sourceUrl": "https://fdc.nal.usda.gov/download-datasets/",
+  "foods": [
+    {
+      "fdcId": 173424,
+      "label": "Hard-boiled egg",
+      "description": "Egg, whole, cooked, hard-boiled",
+      "aliases": [
+        "egg",
+        "eggs",
+        "anda",
+        "ande"
+      ],
+      "kcalPer100g": 155.0,
+      "proteinPer100g": 12.58,
+      "portions": [
+        {
+          "unit": "cup, chopped",
+          "gramsPerUnit": 136.0
+        },
+        {
+          "unit": "tbsp",
+          "gramsPerUnit": 8.5
+        },
+        {
+          "unit": "large",
+          "gramsPerUnit": 50.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171844,
+      "label": "Plain roti or chapati, commercially prepared",
+      "description": "Bread, chapati or roti, plain, commercially prepared",
+      "aliases": [
+        "roti",
+        "rotiyan",
+        "chapati",
+        "chapatti"
+      ],
+      "kcalPer100g": 297.0,
+      "proteinPer100g": 11.25,
+      "portions": [
+        {
+          "unit": "piece",
+          "gramsPerUnit": 68.0
+        }
+      ]
+    },
+    {
+      "fdcId": 174075,
+      "label": "Whole-wheat chapati, commercially prepared",
+      "description": "Bread, chapati or roti, whole wheat, commercially prepared, frozen",
+      "aliases": [
+        "whole wheat roti",
+        "atta roti"
+      ],
+      "kcalPer100g": 299.0,
+      "proteinPer100g": 7.85,
+      "portions": [
+        {
+          "unit": "piece",
+          "gramsPerUnit": 43.0
+        }
+      ]
+    },
+    {
+      "fdcId": 168878,
+      "label": "Cooked white rice",
+      "description": "Rice, white, long-grain, regular, enriched, cooked",
+      "aliases": [
+        "rice",
+        "chawal",
+        "chaaval"
+      ],
+      "kcalPer100g": 130.0,
+      "proteinPer100g": 2.69,
+      "portions": [
+        {
+          "unit": "cup",
+          "gramsPerUnit": 158.0
+        }
+      ]
+    },
+    {
+      "fdcId": 172421,
+      "label": "Cooked lentils, without salt",
+      "description": "Lentils, mature seeds, cooked, boiled, without salt",
+      "aliases": [
+        "dal",
+        "daal",
+        "lentils"
+      ],
+      "kcalPer100g": 116.0,
+      "proteinPer100g": 9.02,
+      "portions": [
+        {
+          "unit": "cup",
+          "gramsPerUnit": 198.0
+        },
+        {
+          "unit": "tbsp",
+          "gramsPerUnit": 12.3
+        }
+      ]
+    },
+    {
+      "fdcId": 173757,
+      "label": "Cooked chickpeas, without salt",
+      "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+      "aliases": [
+        "chana",
+        "chole",
+        "chickpeas"
+      ],
+      "kcalPer100g": 164.0,
+      "proteinPer100g": 8.86,
+      "portions": [
+        {
+          "unit": "cup",
+          "gramsPerUnit": 164.0
+        }
+      ]
+    },
+    {
+      "fdcId": 171284,
+      "label": "Plain whole-milk yogurt",
+      "description": "Yogurt, plain, whole milk",
+      "aliases": [
+        "dahi",
+        "yogurt",
+        "curd"
+      ],
+      "kcalPer100g": 61.0,
+      "proteinPer100g": 3.47,
+      "portions": [
+        {
+          "unit": "container (6 oz)",
+          "gramsPerUnit": 170.0
+        },
+        {
+          "unit": "container (8 oz)",
+          "gramsPerUnit": 227.0
+        },
+        {
+          "unit": "container (4 oz)",
+          "gramsPerUnit": 226.0
+        },
+        {
+          "unit": "cup (8 fl oz)",
+          "gramsPerUnit": 245.0
+        }
+      ]
+    },
+    {
+      "fdcId": 172688,
+      "label": "Whole-wheat bread",
+      "description": "Bread, whole-wheat, commercially prepared",
+      "aliases": [
+        "bread",
+        "whole wheat bread"
+      ],
+      "kcalPer100g": 252.0,
+      "proteinPer100g": 12.45,
+      "portions": [
+        {
+          "unit": "slice",
+          "gramsPerUnit": 32.0
+        },
+        {
+          "unit": "oz",
+          "gramsPerUnit": 28.35
+        }
+      ]
+    },
+    {
+      "fdcId": 173944,
+      "label": "Raw banana",
+      "description": "Bananas, raw",
+      "aliases": [
+        "banana",
+        "kela"
+      ],
+      "kcalPer100g": 89.0,
+      "proteinPer100g": 1.09,
+      "portions": [
+        {
+          "unit": "cup, mashed",
+          "gramsPerUnit": 225.0
+        },
+        {
+          "unit": "cup, sliced",
+          "gramsPerUnit": 150.0
+        },
+        {
+          "unit": "extra small (less than 6\" long)",
+          "gramsPerUnit": 81.0
+        },
+        {
+          "unit": "small (6\" to 6-7/8\" long)",
+          "gramsPerUnit": 101.0
+        },
+        {
+          "unit": "medium (7\" to 7-7/8\" long)",
+          "gramsPerUnit": 118.0
+        }
+      ]
+    },
+    {
+      "fdcId": 173904,
+      "label": "Dry oats",
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "aliases": [
+        "oats",
+        "oatmeal"
+      ],
+      "kcalPer100g": 379.0,
+      "proteinPer100g": 13.15,
+      "portions": [
+        {
+          "unit": "cup",
+          "gramsPerUnit": 81.0
+        },
+        {
+          "unit": "cup",
+          "gramsPerUnit": 81.818
+        }
+      ]
+    }
+  ]
+}
