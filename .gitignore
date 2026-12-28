@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.vercel/
+*.tsbuildinfo
+*.log
+.DS_Store
+.test-dist/
+playwright-report/
+test-results/
+deploy-package/
+.cache/
+deploy-beta/
